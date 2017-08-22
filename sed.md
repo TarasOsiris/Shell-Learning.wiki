@@ -13,7 +13,7 @@ Substitute `day` for `night` in the `oldfile.txt` and write output into `newfile
 sed s/day/night/ <oldfile.txt >newfile.txt
 
 # 2 the same
-sed s/day/night/ old >new
+sed s/day/night/ oldfile.txt >newfile.txt
 ```
 
 ---
