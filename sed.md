@@ -24,11 +24,13 @@ sed 's/day/night/' oldfile.txt >newfile.txt
 
 ## Example Explained
 
+`sed 's/one/ONE/' <file`
+
 | Part | Explanation |
 |-|-|
 | s	  | Substitute command |
 | /../../ |	  Delimiter | 
 | one	  | Regular Expression Pattern Search Pattern |
-ONE	  Replacement string
+| ONE	  | Replacement string |
 
 ---
