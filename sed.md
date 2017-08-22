@@ -4,8 +4,12 @@ Sed is the ultimate **s**tream **ed**itor.
 
 ### s for substitution
 
+---
+
 Substitute `day` for `night` in the `oldfile.txt` and write output into `newfile.txt`
 
 ```sh
 sed s/day/night/ <oldfile.txt >newfile.txt
 ```
+
+---
