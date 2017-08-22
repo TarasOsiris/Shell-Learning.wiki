@@ -2,7 +2,7 @@ What is it?
 
 Sed is the ultimate **s**tream **ed**itor.
 
-### s for substitution
+# s for substitution
 
 ---
 
@@ -21,5 +21,13 @@ echo day | sed s/day/night/
 # 4 Proper syntax (best practices) ALWAYS USE QUOTES!
 sed 's/day/night/' oldfile.txt >newfile.txt
 ```
+
+## Example Explained
+
+| Part | Explanation |
+| s	  | Substitute command |
+| /../../ |	  Delimiter | 
+| one	  | Regular Expression Pattern Search Pattern |
+ONE	  Replacement string
 
 ---
