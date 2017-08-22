@@ -37,3 +37,4 @@ sed 's/day/night/' oldfile.txt >newfile.txt
 
 # Using `&` as the matched string
 
+`sed 's/[a-z]*/(&)/' <old >new` - put parentheses around first found word
