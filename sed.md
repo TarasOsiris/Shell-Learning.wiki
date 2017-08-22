@@ -34,3 +34,6 @@ sed 's/day/night/' oldfile.txt >newfile.txt
 | `ONE`	  | Replacement string |
 
 ---
+
+# Using `&` as the matched string
+
