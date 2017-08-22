@@ -38,3 +38,10 @@ sed 's/day/night/' oldfile.txt >newfile.txt
 # Using `&` as the matched string
 
 `sed 's/[a-z]*/(&)/' <old >new` - put parentheses around first found word
+
+---
+
+Double the first found number
+
+Input: `echo "123 abc" | sed 's/[0-9]*/& &/'`
+Output: `123 123 abc`
