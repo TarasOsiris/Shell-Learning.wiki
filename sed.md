@@ -44,5 +44,5 @@ sed 's/day/night/' oldfile.txt >newfile.txt
 Double the first found number
 
 Input: `echo "123 abc" | sed 's/[0-9]*/& &/'`
-
+Input: `echo "123 abc" | sed 's/[0-9][0-9]*/& &/'` - make sure we match a number
 Output: `123 123 abc`
