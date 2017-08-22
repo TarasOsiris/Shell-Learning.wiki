@@ -18,7 +18,7 @@ sed s/day/night/ oldfile.txt >newfile.txt
 # 3
 echo day | sed s/day/night/ 
 
-# 4 Proper syntax (best practices)
+# 4 Proper syntax (best practices) ALWAYS USE QUOTES!
 sed 's/day/night/' oldfile.txt >newfile.txt
 ```
 
