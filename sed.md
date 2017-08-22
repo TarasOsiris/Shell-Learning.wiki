@@ -28,9 +28,9 @@ sed 's/day/night/' oldfile.txt >newfile.txt
 
 | Part | Explanation |
 |-|-|
-| s	  | Substitute command |
-| /../../ |	  Delimiter | 
-| one	  | Regular Expression Pattern Search Pattern |
-| ONE	  | Replacement string |
+| `s`	  | Substitute command |
+| `/../../` |	  Delimiter | 
+| `one`	  | Regular Expression Pattern Search Pattern |
+| `ONE`	  | Replacement string |
 
 ---
