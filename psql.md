@@ -1,3 +1,5 @@
 Connect to psql: `psql -U postgres` (`-U postgres` - as user) `postgres`
 
-`\l` - list databases
+Commands:
+* `\l` - list databases
+* `\q` - Quit/Exit
