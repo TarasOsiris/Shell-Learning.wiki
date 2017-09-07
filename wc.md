@@ -2,6 +2,7 @@
 
 ## Options
 
+| Tables        | Are           |
 |-|-|
 | -c, --bytes	 | print the byte counts. |
 | -m, --chars	 | print the character counts. |
