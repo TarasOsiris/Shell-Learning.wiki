@@ -6,3 +6,5 @@ Commands:
 * `\l` - list databases
 * `\q` - Quit/Exit
 * `\x` - toggle output results colums <-> tables
+
+* `\d+ my_table` - show table dependencies
