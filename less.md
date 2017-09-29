@@ -3,7 +3,7 @@
 * `q`, `:q`, `Q`, `:Q`, `ZZ` - exit
 
 # Moving
-
+```
   e  ^E  j  ^N  CR  *  Forward  one line   (or N lines).
   y  ^Y  k  ^K  ^P  *  Backward one line   (or N lines).
   f  ^F  ^V  SPACE  *  Forward  one window (or N lines).
@@ -21,3 +21,4 @@
         ---------------------------------------------------
         Default "window" is the screen height.
         Default "half-window" is half of the screen height.
+```
