@@ -4,7 +4,7 @@
 
 # Moving
 ```
-  `e`  `^E`  `j`  `^N`  `CR`  *  Forward  one line   (or N lines).
+  e  ^E  j  ^N  CR  *  Forward  one line   (or N lines).
   y  ^Y  k  ^K  ^P  *  Backward one line   (or N lines).
   f  ^F  ^V  SPACE  *  Forward  one window (or N lines).
   b  ^B  ESC-v      *  Backward one window (or N lines).
