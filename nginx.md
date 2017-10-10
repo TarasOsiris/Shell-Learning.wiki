@@ -7,3 +7,5 @@ Where `signal` may be one of the following:
 * `quit` — graceful shutdown
 * `reload` — reloading the configuration file
 * `reopen` — reopening the log files
+
+Get list of running nginx processes: `ps -ax | grep nginx`
