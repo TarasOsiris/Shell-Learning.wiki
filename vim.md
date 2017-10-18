@@ -16,3 +16,7 @@ map <leader>tm :tabmove
 * Next tab: `g` `t`
 * Prior tab: `g` `T`
 * Numbered tab: `tab_num` `g` `t`
+
+# NERDTree
+
+
