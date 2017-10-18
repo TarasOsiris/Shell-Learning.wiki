@@ -1,3 +1,5 @@
+* `,f` - recent files
+
 # Exit
 
 * `Shift` + `Z` + `Z` - Save file and exit
