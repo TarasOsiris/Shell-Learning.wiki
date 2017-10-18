@@ -1,4 +1,6 @@
 * `,f` - recent files
+* `,nn` - toggle tree view
+
 
 # Exit
 
