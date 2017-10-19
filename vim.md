@@ -6,9 +6,11 @@
 
 ## Exit
 
-* `Shift` + `Z` + `Z` - Save file and exit
+* `Shift` + `Z` + `Z` - Save file and quit or `:x` or `:wq`
+* `:q` - quit
 * `:q!` - discard changes and quit
-* `:wq` - save changes and quit
+* `:w` - save changes
+
 
 ## Tabs
 
