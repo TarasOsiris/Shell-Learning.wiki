@@ -3,6 +3,11 @@
 * `,f` - recent files
 * `,nn` - toggle tree view
 
+# Navigation
+
+* `w` - Position the cursor at the start of the word
+* `e` - Position the cursor at the end of the word
+
 
 ## Exit
 
