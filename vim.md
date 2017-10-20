@@ -3,7 +3,7 @@
 * `,f` - recent files
 * `,nn` - toggle tree view
 
-# Navigation
+## Navigation
 
 * `e` - Position the cursor at the end of the word
 
