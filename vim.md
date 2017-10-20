@@ -7,6 +7,10 @@
 
 * `e` - Position the cursor at the end of the word
 
+## Select
+
+* `v` - select characters
+* `V` - select lines
 
 ## Exit
 
