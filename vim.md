@@ -6,8 +6,9 @@
 ## Core
 
 * `e` - Position the cursor at the end of the word
-* `i` - insert
-* `a` - append
+* `i` - insert at cursor
+* `I` - insert at beginning of line
+* `a` - append at cursor
 * `A` - append at the end of line
 
 ## Select
