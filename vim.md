@@ -3,9 +3,12 @@
 * `,f` - recent files
 * `,nn` - toggle tree view
 
-## Navigation
+## Core
 
 * `e` - Position the cursor at the end of the word
+* `i` - insert
+* `a` - append
+* `A` - append at the end of line
 
 ## Select
 
