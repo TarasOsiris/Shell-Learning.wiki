@@ -23,6 +23,11 @@
 * `:q!` - discard changes and quit
 * `:w` - save changes
 
+## Comments
+
+* `gcc` to comment out a line (takes a count)
+* `gc` to comment out the target of a motion. 
+* `gcu` uncomments a set of adjacent commented lines.
 
 ## Tabs
 
