@@ -44,6 +44,10 @@ map <leader>tm :tabmove
 
 ## NERDTree
 
+### Bookmarks
+
+`:Bookmark <bookmark-name>` - create bookmark
+
 ### Files
 * `o` open in prev window
 * `go` preview
