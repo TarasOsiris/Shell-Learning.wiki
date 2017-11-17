@@ -1,3 +1,5 @@
+Terminal
+
 |Keys|Action|
 |-|-|
 | CTRL-B | Move the cursor left |
