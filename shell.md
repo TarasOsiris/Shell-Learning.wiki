@@ -12,3 +12,6 @@ Terminal
 | CTRL-U | Erase from cursor to beginning of line |
 | CTRL-K | Erase from cursor to end of line |
 | CTRL-Y | Paste erased text (for example, from CTRL-U)|
+
+# stdin, stdout, stderr
+To send standard output to stdin.txt and standard error to error.txt, use the 2> syntax, like this: `ls /fffffffff > stdin.txt 2> error.txt`
